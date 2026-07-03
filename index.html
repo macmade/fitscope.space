@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<!--
+/*******************************************************************************
+ * The MIT License (MIT)
+ *
+ * Copyright (c) 2026, Jean-David Gadina - www.xs-labs.com
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the Software), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE.
+ ******************************************************************************/
+-->
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FITScope — Astrophotography Image Viewer for macOS</title>
+        <meta name="description" content="FITScope is a powerful macOS app for viewing, analyzing and enhancing astronomical images. Stretch, curves, levels, star detection, plate solving and more.">
+
+        <meta property="og:title" content="FITScope — Astrophotography Image Viewer for macOS">
+        <meta property="og:description" content="A powerful macOS app for viewing, analyzing and enhancing astronomical images.">
+        <meta property="og:type" content="website">
+
+        <link rel="icon" href="img/icon.png">
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+
+        <!-- Header -->
+        <header class="site-header">
+            <div class="wrap">
+                <a class="brand" href="#top">
+                    <img src="img/icon.png" alt="FITScope app icon">
+                    <span>
+                        <span class="brand-name">FITScope</span><br>
+                        <span class="brand-tag">Astrophotography Image Viewer for macOS</span>
+                    </span>
+                </a>
+
+                <a class="github-link" href="https://github.com/macmade/FITScope" target="_blank" rel="noopener">
+                    <img class="svg-icon" src="img/github.svg" alt="" aria-hidden="true">
+                    <span class="gh-text">View on GitHub</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="wrap">
+                <div class="hero-copy reveal">
+                    <h1>Process Your Astrophotography, Natively on Mac</h1>
+                    <p class="lede">FITScope is a powerful macOS app for viewing, analyzing and enhancing astronomical images.</p>
+
+                    <div class="btn-row">
+                        <a class="btn btn-primary" href="https://github.com/macmade/FITScope/releases" target="_blank" rel="noopener">
+                            <img class="svg-icon" src="img/download.svg" alt="" width="18" height="18" aria-hidden="true">
+                            Download FITScope
+                        </a>
+
+                        <!-- TODO: replace href with the Mac App Store URL once published -->
+                        <a class="btn btn-appstore" href="#" rel="noopener">
+                            <img class="svg-icon" src="img/apple.svg" alt="" width="22" height="22" aria-hidden="true">
+                            <span class="store-label"><small>Download on the</small><strong>Mac App Store</strong></span>
+                        </a>
+                    </div>
+
+                    <p class="sys-req">
+                        <img class="svg-icon" src="img/display.svg" alt="" aria-hidden="true">
+                        Requires macOS 15 or later
+                    </p>
+                </div>
+
+                <div class="hero-shot reveal">
+                    <div class="window-frame">
+                        <div class="titlebar"><i></i><i></i><i></i></div>
+                        <div class="shot-placeholder">
+                            <img class="svg-icon" src="img/placeholder.svg" alt="" aria-hidden="true">
+                            <span>Screenshot</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Powerful Tools -->
+        <section class="feature-section">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <h2>Powerful Tools for Astrophotographers</h2>
+                    <p>Everything you need to bring out the beauty in your data.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/fits.svg" alt="" aria-hidden="true"></div>
+                        <h3>FITS &amp; XISF Optimized</h3>
+                        <p>Built from the ground up for astronomy's native formats, with full metadata support.</p>
+                    </div>
+
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/processing.svg" alt="" aria-hidden="true"></div>
+                        <h3>Advanced Processing</h3>
+                        <p>Stretch, curves, levels, gamma, white balance, saturation and more.</p>
+                    </div>
+
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/stars.svg" alt="" aria-hidden="true"></div>
+                        <h3>Star Detection</h3>
+                        <p>Detect and analyze stars with precision and customization.</p>
+                    </div>
+
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/platesolve.svg" alt="" aria-hidden="true"></div>
+                        <h3>Plate Solving</h3>
+                        <p>Identify objects and solve images to match the night sky.</p>
+                    </div>
+
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/performance.svg" alt="" aria-hidden="true"></div>
+                        <h3>High Performance</h3>
+                        <p>Optimized for speed and smooth performance with large datasets.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Designed for Workflow -->
+        <section class="feature-section" style="padding-top:0">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <h2>Designed for Your Workflow</h2>
+                    <p>From exploration to analysis — FITScope has you covered.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="feature-card reveal">
+                        <div class="format-chips">
+                            <span>FITS</span><span>XISF</span><span>RAW</span><span>TIFF</span><span>JPEG</span><span>PNG</span>
+                        </div>
+                        <h3>Multiple Formats</h3>
+                        <p>Support for FITS, XISF, RAW, TIFF, JPEG and PNG files.</p>
+                    </div>
+
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/batch.svg" alt="" aria-hidden="true"></div>
+                        <h3>Batch Processing</h3>
+                        <p>Process multiple files at once with customizable actions.</p>
+                        <span class="soon-badge">Coming Soon</span>
+                    </div>
+
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/stacking.svg" alt="" aria-hidden="true"></div>
+                        <h3>Image Stacking</h3>
+                        <p>Stack your images to reduce noise and reveal faint details.</p>
+                        <span class="soon-badge">Coming Soon</span>
+                    </div>
+
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/workspace.svg" alt="" aria-hidden="true"></div>
+                        <h3>Customizable Workspace</h3>
+                        <p>Adjust the layout and panels to match your workflow.</p>
+                    </div>
+
+                    <div class="feature-card reveal">
+                        <div class="icon"><img class="svg-icon" src="img/metadata.svg" alt="" aria-hidden="true"></div>
+                        <h3>Metadata Explorer</h3>
+                        <p>View detailed metadata and headers with ease.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature highlights -->
+        <!--
+            Screenshot slots: each .window-frame currently shows a placeholder.
+            To use a real screenshot, replace the <div class="shot-placeholder">…</div>
+            with:  <img class="shot-img" src="img/your-screenshot.png" alt="…">
+        -->
+        <section class="highlights">
+            <div class="wrap">
+
+                <!-- 1 — Processing -->
+                <article class="highlight reveal">
+                    <div class="highlight-copy">
+                        <span class="eyebrow">Image processing</span>
+                        <h3>A complete, non-destructive processing pipeline</h3>
+                        <p>Reveal faint signal and shape your image with a full suite of adjustments — applied live, while your original data stays untouched.</p>
+                        <ul class="highlight-list">
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>Stretch &amp; gamma</strong> to lift detail out of the noise floor.</span></li>
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>Curves &amp; levels</strong> with per-channel control.</span></li>
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>White balance, saturation</strong> and automatic debayering.</span></li>
+                        </ul>
+                    </div>
+                    <div class="highlight-media">
+                        <div class="window-frame">
+                            <div class="titlebar"><i></i><i></i><i></i></div>
+                            <div class="shot-placeholder">
+                                <img class="svg-icon" src="img/placeholder.svg" alt="" aria-hidden="true">
+                                <span>Screenshot</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2 — Analysis -->
+                <article class="highlight reverse reveal">
+                    <div class="highlight-copy">
+                        <span class="eyebrow">Astrometry</span>
+                        <h3>Detect stars, solve the field, name every object</h3>
+                        <p>FITScope reads the sky in your frame — measuring stars, solving the plate, and labeling deep-sky objects directly on the image.</p>
+                        <ul class="highlight-list">
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>Star detection</strong> with FWHM, HFR and eccentricity.</span></li>
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>Plate solving</strong> via nova.astrometry.net.</span></li>
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>Overlays</strong> for objects, equatorial grid, north and scale.</span></li>
+                        </ul>
+                    </div>
+                    <div class="highlight-media">
+                        <div class="window-frame">
+                            <div class="titlebar"><i></i><i></i><i></i></div>
+                            <div class="shot-placeholder">
+                                <img class="svg-icon" src="img/placeholder.svg" alt="" aria-hidden="true">
+                                <span>Screenshot</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3 — Metadata -->
+                <article class="highlight reveal">
+                    <div class="highlight-copy">
+                        <span class="eyebrow">Metadata</span>
+                        <h3>Every header and keyword, at your fingertips</h3>
+                        <p>Inspect the full FITS header and a configurable information panel covering everything your capture software recorded.</p>
+                        <ul class="highlight-list">
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>Searchable FITS headers</strong> exactly as written.</span></li>
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>Configurable info panel</strong> — exposure, gain, filter, temperature.</span></li>
+                            <li><img class="svg-icon" src="img/check.svg" alt="" aria-hidden="true"><span><strong>Coordinates &amp; sampling</strong> with RA/Dec and pixel scale.</span></li>
+                        </ul>
+                    </div>
+                    <div class="highlight-media">
+                        <div class="window-frame">
+                            <div class="titlebar"><i></i><i></i><i></i></div>
+                            <div class="shot-placeholder">
+                                <img class="svg-icon" src="img/placeholder.svg" alt="" aria-hidden="true">
+                                <span>Screenshot</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Built by Astrophotographers -->
+        <section class="built">
+            <div class="wrap">
+                <div class="built-panel reveal">
+                    <img class="app-icon" src="img/icon.png" alt="FITScope app icon">
+                    <div>
+                        <h2>Built by an Astrophotographer, for Astrophotographers</h2>
+                        <p>FITScope is crafted with passion for astronomy and attention to detail. It's more than a viewer — it's a complete toolkit for exploring the universe.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="wrap">
+                <div class="footer-brand">
+                    <img src="img/icon.png" alt="FITScope icon">
+                    <span>FITScope<br><span class="ft-sub">Astrophotography Image Viewer for macOS</span></span>
+                </div>
+
+                <div class="footer-right">
+                    <a class="footer-gh" href="https://github.com/macmade/FITScope" target="_blank" rel="noopener">
+                        <img class="svg-icon" src="img/github.svg" alt="" aria-hidden="true">
+                        GitHub
+                    </a>
+                    <span class="copyright">© 2026 <a href="https://www.xs-labs.com" target="_blank" rel="noopener">XS-Labs</a>. All rights reserved.</span>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
